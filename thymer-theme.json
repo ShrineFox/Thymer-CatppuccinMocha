@@ -1,0 +1,15 @@
+{
+  "id": "niklashog.catppuccinmocha",
+  "name": "Catppuccin Mocha",
+  "author": "niklashog",
+  "version": "1.0.0",
+  "description": "A quiet dark theme.",
+  "variants": [
+    {
+      "id": "catppuccinmocha-dark",
+      "name": "Catppuccin Mocha Dark",
+      "appearance": "dark",
+      "css": "CatppuccinMocha.css"
+    }
+  ]
+}
