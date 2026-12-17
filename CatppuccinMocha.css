@@ -1,32 +1,127 @@
 html:root {
-  --font-sans: Tahoma, sans-serif;
-  --color-bg-50: #11111b;
-  --color-bg-100: #181825;
-  --color-bg-150: #1e1e2e;
-  --color-bg-200: #313244;
-  --color-bg-300: #45475a;
-  --color-bg-400: #585b70;
-  --color-bg-500: #6c7086;
-  --color-bg-600: #45475a;
-  --color-bg-700: #313244;
-  --color-bg-800: #1e1e2e;
-  --color-bg-900: #181825;
-  --color-bg-950: #11111b;
-  --color-primary-50:  #cba6f704;
-  --color-primary-100: #cba6f70f;
-  --color-primary-200: #cba6f71f;
-  --color-primary-300: #cba6f72f;
-  --color-primary-400: #cba6f75f;
-  --color-primary-500: #cba6f77f;
-  --color-primary-600: #cba6f79f;
-  --color-primary-700: #cba6f7bf;
-  --color-primary-800: #cba6f7cf;
-  --color-primary-900: #cba6f7df;
-  --color-primary-950: #cba6f7ff;
-  --font-sans: Tahoma, sans-serif;
+	--color-primary-500: #02FF9C;
+	--color-orange-700: #02FF9C;
+	--ed-block-note-border: #02FF9C;
+	--ed-block-note-bg: #02FF9C5F;
+	--color-bg-600: transparent;
+	--color-bg-700: transparent;
+    --color-bg-800: #0000005a;
+	--status-bg-color: transparent;
+	--panel-bg-color: transparent;
+	--sidepanel-bg-color: transparent;
+	--panel-sizer-bg-color: transparent;
+	--panel-sizer-border-color: transparent;
+	--color-gradient-scrim: transparent;
+	--side-bg-color: transparent;
+	--side-bg-focus: #2a2f3550;
+	--sidebar-bg-hover: #21242a9e;
+	--cmdpal-bg-color: #0000009f;
+	--text-muted: var(--color-text-300);
+	--text-xmuted: var(--color-text-400);
+
+	--font-sans: Tahoma, sans-serif;
+
+	--text-base-size: 19px;
+	--text-size-xxsmall: .7875rem;
+	--text-size-xsmall: .85rem;
+	--text-size-smaller: .9125rem;
+	--text-size-small: .975rem;
+	--text-size-normal: .9975rem;
+	--text-size-large: 1.12rem;
+	--text-size-larger: 1.235rem;
+	--text-size-h1: 2rem;
+	--text-size-h2: 2.2rem;
+
+    --cell-color: #00FF90;
+    --flame-text-shadow: 0 0 3px #4affb0, 0 0 6px #000000, 0 0 10px #ffffff;
+    --flame-color-0: #00FF90;
+    --flame-color-1: #419c5f;
+    --flame-color-2: #FFD800;
+    --flame-color-3: #4CFF00;
+    --flame-color-4: #48be6f;
+    --flame-color-5: #0026FF;
+    --flame-color-6: #B200FF;
+    --flame-color-7: #0026FF;
+    --flame-color-8: #000;
+    --flame-color-9: #FF00DC;
+    --flame-color-10: #FFD800;
+    --flame-color-11: #fff;
 }
 
+@font-face {
+	font-family: 'typesauce' !important;
+	src: url('https://shrinefox.com/css/projects/Vinesauce/typesauce.woff2') format('woff') !important;
+}
+
+h1.title.id--h1 {
+    font-family: 'typesauce';
+	letter-spacing: 2px;
+}
+
+.heading-h1>span, .heading-h2>span, .heading-h3>span, .heading-h4>span, .heading-h5>span {
+    font-family: 'typesauce';
+    letter-spacing: 0.05em;
+}
+
+
+title {
+	font-family: 'typesauce' !important;
+}
+
+body {
+    animation: 12s linear 0s infinite bgkey;
+    background-repeat: repeat;
+    background: url(https://shrinefox.com/images/projects/Vinesauce/shroom.webp);
+}
+
+.app 
+{
+	animation: 18s linear 0s infinite splat;
+	background: url(https://shrinefox.com/images/projects/Vinesauce/splatter.webp);
+	background-repeat: repeat;
+}
+
+@keyframes bgkey {
+	from {
+		background-position:  256px 0;
+	}
+
+	to {
+		background-position:  0 256px;
+	}
+}
+
+@keyframes splat {
+	from {
+		background-position:  0 512px;
+	}
+
+	to {
+		background-position:  0 0px;
+	}
+}
+
+.vscrollbar-thumb {
+    -webkit-mask-image: url(https://shrinefox.com/images/projects/Vinesauce/splatter.webp);
+}
+
+
 .sidebar-item.sidebar-item-hoverable.sidebar-item-collection {
-  width: 114% !important;
-  font-size: 13pt !important;
+	width: 114% !important;
+	font-size: 13pt !important;
+}
+
+.cmdpal--inline {
+    backdrop-filter: blur(4px);
+}
+
+.statusbar--status-bar,
+.sidebar > .sidebar--top, .sidebar > .sidebar--body, 
+.panel-controls, .panel-bar--tabsbar, .title-bar {
+	backdrop-filter: blur(5px);
+    background: #0000006f !important;
+}
+
+.panel-h-sizer-handle.clickable.sidebar-h-sizer.sb_sizer {
+    background: #0000006f !important;
 }
